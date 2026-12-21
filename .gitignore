@@ -1,0 +1,6 @@
+# Ejecutables compilados
+*.exe
+*.out
+
+# Copia de entrega (contiene número de boleta)
+MN_*/
